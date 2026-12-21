@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:ital,opsz,wght@0,14..32,300..800;1,14..32,300..800&display=swap" rel="stylesheet">
 <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
-<link rel="stylesheet" href="styles.css?v=12081416">
+<link rel="stylesheet" href="styles.css?v=12210205">
 </head>
 <body>
 
@@ -157,8 +157,56 @@
       </div>
       <div class="about-card reveal">
         <p>I'm a <strong>Computer Engineering student at Virginia Tech</strong> (Class of 2028), specializing in robotics and autonomous systems. The messier the integration between hardware and software, the more I enjoy it.</p>
-        <p>I'm a software engineer on the <strong>Competitive Robotics Organization (CRO)</strong> team at Virginia Tech — where most of my real engineering education has happened, outside the classroom.</p>
+        <p>I'm an <strong>undergraduate research assistant in the Collaborative Robotics Lab (Collab)</strong> at Virginia Tech, working on agentic policies for bimanual manipulation. Before that I was a robotics software engineer on the <strong>Competitive Robotics Organization (CRO)</strong> team — where most of my real engineering education happened, outside the classroom.</p>
         <p>Right now I'm building <strong>Mini Tesla</strong>, an autonomous EV and robotics platform, and a <strong>ROS 2 Warehouse Fleet Simulation</strong>. Before them: Lunar ResQ and Mining Mayhem, competition robots involving ROS/ROS 2 autonomy, navigation, simulation, and hardware integration. When I'm not writing firmware, I'm running my Prusa MK4S, doing PCB work, or out shooting photos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="padding-top:20px">
+  <div class="wrap">
+    <p class="eyebrow reveal">Experience</p>
+    <div class="edu">
+      <div class="reveal">
+        <h2>Research and robotics software.</h2>
+        <p class="edu-sub">From competition robots to a university research lab: building the software that makes robots navigate, perceive, and manipulate.</p>
+      </div>
+      <div>
+        <div class="edu-card reveal">
+          <div class="edu-row">
+            <h3>Undergraduate Research Assistant</h3>
+            <span class="pbadge" style="margin:0;flex-shrink:0">Current</span>
+          </div>
+          <p class="deg">Collaborative Robotics Lab (Collab), Virginia Tech</p>
+          <p class="meta">December 2026 – Present</p>
+          <ul class="exp-list">
+            <li>Implementing <strong>agentic policies for bimanual manipulation</strong> with two PiperX robotic arms.</li>
+            <li>Exploring how pretrained <strong>vision-language models</strong> use visual feedback to select robot actions and update task plans.</li>
+            <li>Investigating how to estimate object orientation from overhead <strong>RealSense RGB-D</strong> images to align the grippers.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">agentic policies</span><span class="tag">vlms</span><span class="tag">bimanual manipulation</span><span class="tag">rgb-d perception</span>
+          </div>
+        </div>
+        <div class="edu-card reveal" style="margin-top:22px">
+          <div class="edu-row">
+            <h3>Robotics Software Engineer</h3>
+          </div>
+          <p class="deg">VT Competitive Robotics Organization (CRO)</p>
+          <p class="meta">September 2024 – May 2026</p>
+          <ul class="exp-list">
+            <li>Developed <strong>ROS 2 motion control and navigation</strong> software for autonomous competition robots.</li>
+            <li>Tuned PID-based motion-control nodes to improve drive stability, path tracking, and responsiveness.</li>
+            <li>Debugged odometry, TF transforms, localization, and navigation-stack issues across simulation and hardware.</li>
+            <li>Built a custom <strong>telemetry server</strong> to stream Isaac ROS nvblox data for real-time visualization, debugging, and mapping.</li>
+            <li>Coordinated software tasks across navigation, simulation, perception, and embedded interfaces for a multi-member team.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">ros 2</span><span class="tag">nav2</span><span class="tag">pid control</span><span class="tag">isaac ros</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -189,7 +237,7 @@
     <div class="edu">
       <div class="reveal">
         <h2>Virginia Tech, Class of 2028.</h2>
-        <p class="edu-sub">Robotics focus area within the 128-credit computer engineering program, backed by hands-on competition robotics.</p>
+        <p class="edu-sub">Controls, Robotics and Autonomy focus within the computer engineering program, backed by hands-on competition robotics and research.</p>
       </div>
       <div>
         <div class="edu-card reveal">
@@ -197,12 +245,12 @@
             <h3>Virginia Tech</h3>
             <img class="vt" src="assets/images/vt-logo.svg" alt="Virginia Tech logo">
           </div>
-          <p class="deg">Bachelor of Computer Engineering</p>
+          <p class="deg">Bachelor of Science in Computer Engineering · Controls, Robotics and Autonomy focus</p>
           <p class="meta">Blacksburg, VA · Expected May 2028</p>
           <p class="cw-label">Relevant Coursework</p>
           <div class="tags">
-            <span class="tag">embedded systems</span><span class="tag">circuits &amp; devices</span>
-            <span class="tag">data structures &amp; algorithms</span><span class="tag">computational engineering</span>
+            <span class="tag">embedded systems</span><span class="tag">applied software design</span>
+            <span class="tag">data structures &amp; algorithms</span><span class="tag">computer architecture</span><span class="tag">signals &amp; systems</span>
           </div>
         </div>
       </div>
@@ -225,6 +273,6 @@
   Designed &amp; built by <b>Daksh Gupta</b> · Virginia Tech ECE · 2026
 </footer>
 
-<script src="script.js?v=12081416"></script>
+<script src="script.js?v=12210205"></script>
 </body>
 </html>
