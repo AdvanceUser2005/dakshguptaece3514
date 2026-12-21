@@ -916,3 +916,12 @@ html[data-theme="dark"]::before{
 .exp-list li{position:relative;padding-left:22px;color:var(--gray);font-size:1rem;line-height:1.65}
 .exp-list li::before{content:'';position:absolute;left:2px;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--maroon-fg)}
 .exp-list strong{color:var(--ink);font-weight:600}
+.org-logo{
+  flex-shrink:0;display:flex;align-items:center;justify-content:center;
+  height:46px;padding:7px 14px;border-radius:12px;
+}
+.org-logo img{height:100%;width:auto;max-width:none}
+.org-logo.light{background:#fff;border:1px solid var(--line)}
+.org-logo.dark{background:#161615;border:1px solid #2F2E2B}
+@media(max-width:800px){.org-logo{height:38px;padding:6px 11px}}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
