@@ -55,7 +55,7 @@ header{
 @media(max-width:800px){
   .nav{padding:18px 22px}
   .nav-links{gap:20px}
-  .nav-links li:nth-child(n+5){display:none}
+  .nav-links li:nth-child(n+6),.nav-links li.nav-exp{display:none}
 }
 
 /* ── SHARED ──────────────────────────────────────── */
